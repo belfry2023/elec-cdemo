@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\CMakeFiles\85216523fc8fc8a6d4d4e135e718e14e\flash.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\belfry\workspaceRM\elec-cdemo\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\CMakeFiles\flash" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{3CD4D6A5-B8CF-35E0-A8FF-EB61FFF007A2}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

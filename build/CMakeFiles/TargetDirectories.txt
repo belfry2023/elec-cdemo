@@ -1,0 +1,7 @@
+C:/Users/belfry/workspaceRM/elec-cdemo/build/CMakeFiles/elec-cdemo.dir
+C:/Users/belfry/workspaceRM/elec-cdemo/build/CMakeFiles/flash.dir
+C:/Users/belfry/workspaceRM/elec-cdemo/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/belfry/workspaceRM/elec-cdemo/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/belfry/workspaceRM/elec-cdemo/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+C:/Users/belfry/workspaceRM/elec-cdemo/build/cmake/stm32cubemx/CMakeFiles/USB_Device_Library.dir
+C:/Users/belfry/workspaceRM/elec-cdemo/build/cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir

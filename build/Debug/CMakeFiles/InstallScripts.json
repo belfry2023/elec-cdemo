@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/belfry/workspaceRM/elec-cdemo/build/Debug/cmake_install.cmake",
+		"C:/Users/belfry/workspaceRM/elec-cdemo/build/Debug/cmake/stm32cubemx/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,10 @@
+^C:\USERS\BELFRY\WORKSPACERM\ELEC-CDEMO\CMAKE\STM32CUBEMX\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/belfry/workspaceRM/elec-cdemo -BC:/Users/belfry/workspaceRM/elec-cdemo/build --check-stamp-file C:/Users/belfry/workspaceRM/elec-cdemo/build/cmake/stm32cubemx/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,336 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\USB_DEVICE\Target\usbd_conf.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\USB_DEVICE\App\usb_device.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\USB_DEVICE\App\usbd_desc.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\USB_DEVICE\App\usbd_cdc_if.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Core\Src\main.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Core\Src\gpio.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Core\Src\freertos.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Core\Src\can.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Core\Src\dma.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Core\Src\i2c.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Core\Src\spi.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Core\Src\tim.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Core\Src\usart.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Core\Src\stm32f4xx_it.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Core\Src\stm32f4xx_hal_msp.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Core\Src\stm32f4xx_hal_timebase_tim.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Core\Src\sysmem.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Core\Src\syscalls.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Bsp\daemon\daemon.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Bsp\dwt\bsp_dwt.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Bsp\can\bsp_can.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Bsp\usart\bsp_usart.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Bsp\i2c\bsp_i2c.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Bsp\usb\bsp_usb.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\general_def.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\oled\OLED_Data.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\oled\OLED.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\algorithm\controller.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\algorithm\crc8.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\algorithm\crc16.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\algorithm\kalman_filter.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\algorithm\QuaternionEKF.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\algorithm\user_lib.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\buffer\buffer.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\canopen\canopen_master.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\canopen\canopen_cia402.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\imu\BMI088_driver.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\imu\BMI088.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\imu\ins_task.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\ir\module_ir.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\k230\module_k230.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\key\module_key.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\message_center\message_center.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\power_limit\chassis_power_limit.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\referee\module_referee.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\remote\module_remote.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\servo\module_servo.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\system_guard\system_guard.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\motor\motor_task.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\motor\DJImotor\dji_motor.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\motor\520motor\520motor.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\motor\DMmotor\dmmotor.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\laser\module_laser.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\ui\module_ui.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\shell\shell.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\shell\shell_cmd_list.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\shell\shell_companion.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\shell\shell_ext.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Modules\dm-imu\module_dm-imu.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Application\task_init.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Application\chassis\app_chassis.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Application\cmd\app_cmd.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Application\gimbal\app_gimbal.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Application\gimbal\app_gimbal_ident.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Application\ui\app_ui.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Application\ui\app_shell.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\belfry\workspaceRM\elec-cdemo\Application\ui\app_ui_shell.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\belfry\workspaceRM\elec-cdemo\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\belfry\workspaceRM\elec-cdemo\startup_stm32f407xx.s" />
+  </ItemGroup>
+  <ItemGroup>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\system_stm32f4xx.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_tim.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_tim_ex.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_pcd.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_pcd_ex.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_ll_usb.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_rcc.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_rcc_ex.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_flash.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_flash_ex.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_flash_ramfunc.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_gpio.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_dma_ex.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_dma.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_pwr.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_pwr_ex.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_cortex.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_exti.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_can.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_i2c.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_i2c_ex.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_spi.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f4xx_hal_uart.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\USB_Device_Library.dir\$(Configuration)\usbd_core.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\USB_Device_Library.dir\$(Configuration)\usbd_ctlreq.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\USB_Device_Library.dir\$(Configuration)\usbd_ioreq.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\USB_Device_Library.dir\$(Configuration)\usbd_cdc.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\FreeRTOS.dir\$(Configuration)\croutine.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\FreeRTOS.dir\$(Configuration)\event_groups.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\FreeRTOS.dir\$(Configuration)\list.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\FreeRTOS.dir\$(Configuration)\queue.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\FreeRTOS.dir\$(Configuration)\stream_buffer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\FreeRTOS.dir\$(Configuration)\tasks.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\FreeRTOS.dir\$(Configuration)\timers.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\FreeRTOS.dir\$(Configuration)\cmsis_os.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\FreeRTOS.dir\$(Configuration)\heap_4.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="C:\Users\belfry\workspaceRM\elec-cdemo\build\cmake\stm32cubemx\FreeRTOS.dir\$(Configuration)\port.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Object Libraries">
+      <UniqueIdentifier>{06635ED1-6D4A-3F08-B5D9-7056D565E9FA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{396E9199-4DE5-3F6A-8C6D-5ADAD03A69D7}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

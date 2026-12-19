@@ -74,7 +74,7 @@ void gimbal_init()
     Motor_Init_Config_s pitch_config = {
         .can_init_config = {
             .can_handle = &hcan1,
-            .tx_id = 3,
+            .tx_id = 4,
         },   
         .controller_param_init_config = {
             .angle_PID = {
